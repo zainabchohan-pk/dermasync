@@ -9,7 +9,7 @@ HTTPS also matters because browsers only allow the webcam on HTTPS sites.
 | File | Why it is needed online |
 |---|---|
 | `requirements.txt` | Exact Python package versions (the trained models need scikit-learn 1.9.1) |
-| `packages.txt` | Linux system libraries that OpenCV needs on the server (`libgl1`, `libglib2.0-0`) |
+| `packages.txt` | Linux system libraries OpenCV and MediaPipe need on the server (`libgl1`, `libglib2.0-0`, `libegl1`, `libgles2`) |
 | `.streamlit/config.toml` | White + blue theme |
 | `models/skin_model.pkl`, `models/visual_model.pkl`, `models/calibration.json` | Trained models (committed) |
 | `vision_utils.ensure_face_model()` | Downloads the MediaPipe face model on the server's first run |
@@ -39,7 +39,9 @@ git push -u origin main
 1. Go to https://share.streamlit.io and sign in with GitHub.
 2. Click **Create app**, then **Deploy a public app from GitHub**.
 3. Repository: `<your-username>/dermasync`, branch: `main`, main file: `app.py`.
-4. Open **Advanced settings** and choose **Python 3.11**. This matters: MediaPipe does not support newer versions.
+4. Open **Advanced settings** and choose **Python 3.11**. This matters: the default
+   (3.14) cannot load MediaPipe's library. The Python version can only be chosen when the app
+   is created. To change it later, delete the app and deploy it again.
 5. Pick a URL such as `dermasync`, then click **Deploy**.
 
 The first build takes about 5-10 minutes. After that, every `git push` updates the live app.
