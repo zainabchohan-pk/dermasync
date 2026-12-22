@@ -1,0 +1,51 @@
+{
+  "fitted_on": "2026-12-22",
+  "healthy_reference_faces": 3,
+  "source": "DermNet train split + healthy reference faces",
+  "ranges": {
+    "redness": {
+      "range": [
+        40.023,
+        69.799
+      ],
+      "fitted": true,
+      "healthy_median": 48.062,
+      "condition": "Rosacea",
+      "condition_median": 62.355,
+      "condition_photos": 61,
+      "default_range": [
+        38.0,
+        68.0
+      ]
+    },
+    "roughness": {
+      "range": [
+        0.55,
+        4.1
+      ],
+      "fitted": false
+    },
+    "spots": {
+      "range": [
+        0.801,
+        2.314
+      ],
+      "fitted": true,
+      "healthy_median": 1.209,
+      "condition": "Acne",
+      "condition_median": 1.936,
+      "condition_photos": 25,
+      "default_range": [
+        0.0,
+        4.0
+      ]
+    },
+    "darkness": {
+      "range": [
+        18.0,
+        58.0
+      ],
+      "fitted": false
+    }
+  }
+}

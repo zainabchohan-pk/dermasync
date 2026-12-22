@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+# MediaPipe face model: downloaded automatically on first run
+models/*.task
+models/*.part
+# personal photos - never commit
+My Photos/
+# DermNet images are copyrighted (© DermNet) - used locally for evaluation only
+data/train/
+data/testing/
+# proposal documents contain student IDs - keep private
+*.docx
+.streamlit/secrets.toml

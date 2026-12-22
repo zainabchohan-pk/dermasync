@@ -1,0 +1,107 @@
+{
+  "before": {
+    "Acne": {
+      "images": 125,
+      "usable": 12,
+      "healthy": 11
+    },
+    "Eczema": {
+      "images": 125,
+      "usable": 30,
+      "healthy": 21
+    },
+    "Rosacea": {
+      "images": 125,
+      "usable": 64,
+      "healthy": 46
+    }
+  },
+  "after": {
+    "Acne": {
+      "images": 125,
+      "usable": 35,
+      "healthy": 7,
+      "acne_like": 24,
+      "rule_applied": 0,
+      "median_spot_score": 74.0,
+      "median_cheek_redness": 16.0,
+      "final_counts": {
+        "Acne Breakouts (Clogged Pores)": 18,
+        "Healthy Skin": 7,
+        "Hormonal / Stress Jawline Acne": 6,
+        "Steroid / Formula Cream Erythema": 2,
+        "Hard-Water & Smog Barrier Damage": 2
+      }
+    },
+    "Eczema": {
+      "images": 125,
+      "usable": 50,
+      "healthy": 10,
+      "acne_like": 34,
+      "rule_applied": 0,
+      "median_spot_score": 100.0,
+      "median_cheek_redness": 47.0,
+      "final_counts": {
+        "Acne Breakouts (Clogged Pores)": 31,
+        "Healthy Skin": 10,
+        "Hard-Water & Smog Barrier Damage": 4,
+        "Hormonal / Stress Jawline Acne": 3,
+        "Steroid / Formula Cream Erythema": 1,
+        "Dehydration & Sleep-Deprived Pigmentation": 1
+      }
+    },
+    "Rosacea": {
+      "images": 125,
+      "usable": 82,
+      "healthy": 9,
+      "acne_like": 64,
+      "rule_applied": 0,
+      "median_spot_score": 100.0,
+      "median_cheek_redness": 68.5,
+      "final_counts": {
+        "Acne Breakouts (Clogged Pores)": 62,
+        "Healthy Skin": 9,
+        "Hard-Water & Smog Barrier Damage": 6,
+        "Steroid / Formula Cream Erythema": 3,
+        "Hormonal / Stress Jawline Acne": 2
+      }
+    }
+  },
+  "healthy_refs": [
+    {
+      "file": "sample_portrait.jpg",
+      "final": "Healthy Skin",
+      "spot_score": 0,
+      "cheek_redness": 0
+    },
+    {
+      "file": "IMG_0677.png",
+      "final": "Healthy Skin",
+      "spot_score": 27,
+      "cheek_redness": 34
+    },
+    {
+      "file": "Profile pic.png",
+      "final": "Acne Breakouts (Clogged Pores)",
+      "spot_score": 90,
+      "cheek_redness": 27
+    }
+  ],
+  "test_split": {
+    "Acne": {
+      "usable": 10,
+      "healthy": 2,
+      "acne_like": 6
+    },
+    "Eczema": {
+      "usable": 14,
+      "healthy": 4,
+      "acne_like": 9
+    },
+    "Rosacea": {
+      "usable": 21,
+      "healthy": 3,
+      "acne_like": 16
+    }
+  }
+}

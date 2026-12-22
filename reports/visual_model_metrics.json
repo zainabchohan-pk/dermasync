@@ -1,0 +1,103 @@
+{
+  "data": "DermNet photos with a detectable face, duplicates removed",
+  "duplicates_removed": {
+    "train_internal": 9,
+    "test_in_train": 5,
+    "test_internal": 2
+  },
+  "train_counts": {
+    "Rosacea": 57,
+    "Eczema": 32,
+    "Acne": 24
+  },
+  "test_counts": {
+    "Rosacea": 19,
+    "Eczema": 13,
+    "Acne": 6
+  },
+  "models": {
+    "Majority class (baseline)": {
+      "test_accuracy": 0.5,
+      "test_balanced_accuracy": 0.3333,
+      "test_macro_f1": 0.2222
+    },
+    "Logistic Regression": {
+      "test_accuracy": 0.6579,
+      "test_balanced_accuracy": 0.6336,
+      "test_macro_f1": 0.6146
+    },
+    "Random Forest": {
+      "test_accuracy": 0.6053,
+      "test_balanced_accuracy": 0.6203,
+      "test_macro_f1": 0.5923
+    }
+  },
+  "random_forest_cv_balanced_accuracy": {
+    "mean": 0.554,
+    "std": 0.1312
+  },
+  "per_class": {
+    "Acne": {
+      "precision": 0.3076923076923077,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.42105263157894735,
+      "support": 6.0
+    },
+    "Eczema": {
+      "precision": 0.8888888888888888,
+      "recall": 0.6153846153846154,
+      "f1-score": 0.7272727272727273,
+      "support": 13.0
+    },
+    "Rosacea": {
+      "precision": 0.6875,
+      "recall": 0.5789473684210527,
+      "f1-score": 0.6285714285714286,
+      "support": 19.0
+    },
+    "accuracy": 0.6052631578947368,
+    "macro avg": {
+      "precision": 0.6280270655270656,
+      "recall": 0.6203328834907782,
+      "f1-score": 0.5922989291410344,
+      "support": 38.0
+    },
+    "weighted avg": {
+      "precision": 0.6964265632028791,
+      "recall": 0.6052631578947368,
+      "f1-score": 0.6295715364967442,
+      "support": 38.0
+    }
+  },
+  "feature_importance": {
+    "forehead_redness": 0.125,
+    "cheek_redness": 0.187,
+    "jawline_redness": 0.141,
+    "skin_roughness": 0.451,
+    "spot_score": 0.096
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Acne",
+      "Eczema",
+      "Rosacea"
+    ],
+    "matrix": [
+      [
+        4,
+        1,
+        1
+      ],
+      [
+        1,
+        8,
+        4
+      ],
+      [
+        8,
+        0,
+        11
+      ]
+    ]
+  }
+}

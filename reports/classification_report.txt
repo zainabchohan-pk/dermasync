@@ -1,0 +1,16 @@
+DermaSync Random Forest - test set (2100 rows)
+Best params: {'model__max_depth': 20, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}
+Accuracy: 0.8914   Macro F1: 0.8915
+
+                                           precision    recall  f1-score   support
+
+                             Healthy Skin      0.951     0.934     0.943       351
+           Hormonal / Stress Jawline Acne      0.846     0.868     0.857       349
+         Hard-Water & Smog Barrier Damage      0.857     0.889     0.872       350
+         Steroid / Formula Cream Erythema      0.876     0.856     0.866       348
+Dehydration & Sleep-Deprived Pigmentation      0.943     0.954     0.948       347
+           Acne Breakouts (Clogged Pores)      0.878     0.848     0.862       355
+
+                                 accuracy                          0.891      2100
+                                macro avg      0.892     0.892     0.892      2100
+                             weighted avg      0.892     0.891     0.891      2100

@@ -1,0 +1,8 @@
+﻿
+
+NumberOfLogicalProcessors LoadPercentage
+------------------------- --------------
+                        8             65
+
+
+

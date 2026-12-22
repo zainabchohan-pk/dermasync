@@ -1,0 +1,11 @@
+# DermaSync - Python 3.11 (CPU only). Versions verified by setup_check.py on 2026-12-22.
+# opencv-contrib-python is used instead of opencv-python because mediapipe
+# depends on it; installing both causes cv2 conflicts.
+streamlit==1.69.0
+opencv-contrib-python==5.1.0.95
+mediapipe==1.5.0
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
