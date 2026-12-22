@@ -76,3 +76,4 @@ See **[DEPLOY.md](DEPLOY.md)**: free hosting on Streamlit Community Cloud, in ab
 ```
 
 > Educational decision-support tool. Not a medical diagnosis.
+# dermasync
